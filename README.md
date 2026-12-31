@@ -1,6 +1,6 @@
-# Gappé downloads
+# Gappé Messenger (GappeChat) downloads
 
-**Gappé** (also written Gappe, said “gup-pay”) is a free, end-to-end encrypted messenger app from India. Chats sit in a honeycomb, and a message changes colour as it’s sent, delivered and read.
+**Gappé Messenger** (Gappé for short, also written Gappe or GappeChat, said “gup-pay”) is a free, end-to-end encrypted messenger app from India. Chats sit in a honeycomb, and a message changes colour as it’s sent, delivered and read.
 
 - Website: [gappechat.com](https://gappechat.com)
 - In a browser: [web.gappechat.com](https://web.gappechat.com)
